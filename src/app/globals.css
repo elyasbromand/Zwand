@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f9f6f1;
+  --bg-card: #fdfcf8;
+  --border: #e8e2d9;
+  --ink-primary: #1a1714;
+  --ink-secondary: #6b6560;
+  --ink-muted: #9e9690;
+  --accent: #1a1714;
+  --cream: #f4ede0;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink-primary);
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 0px; }
+
+/* Safe area for iPhone notch / home bar */
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom, 16px); }
+.safe-top { padding-top: env(safe-area-inset-top, 0px); }
+
+/* Skeleton shimmer */
+.skeleton {
+  background: linear-gradient(90deg, #ede8e0 25%, #e4ddd4 50%, #ede8e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Typography */
+.font-display { font-family: "Playfair Display", Georgia, serif; }
+
+/* Custom focus */
+*:focus-visible {
+  outline: 2px solid var(--ink-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Textarea auto-resize feel */
+textarea {
+  field-sizing: content;
+  min-height: 80px;
+}
