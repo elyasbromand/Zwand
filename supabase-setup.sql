@@ -1,5 +1,5 @@
 -- ══════════════════════════════════════════════════════
--- FOLIO — Supabase Setup Script
+-- Zwand — Supabase Setup Script
 -- Run this in: Supabase Dashboard → SQL Editor → New query
 -- ══════════════════════════════════════════════════════
 
