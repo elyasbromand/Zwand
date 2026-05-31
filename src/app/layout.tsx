@@ -3,13 +3,13 @@ import { ClerkProvider } from "@clerk/nextjs";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Folio",
+  title: "Zwand",
   description: "Your personal space to write and share.",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Folio",
+    title: "Zwand",
   },
   icons: {
     apple: "/apple-touch-icon.png",
@@ -24,7 +24,11 @@ export const viewport: Viewport = {
   themeColor: "#f9f6f1",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <ClerkProvider>
       <html lang="en">

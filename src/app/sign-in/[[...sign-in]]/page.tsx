@@ -4,7 +4,7 @@ export default function SignInPage() {
   return (
     <div className="min-h-dvh flex flex-col items-center justify-center px-4" style={{ background: "var(--bg)" }}>
       <div className="mb-8 text-center">
-        <h1 className="font-display text-4xl text-ink-800 mb-2">Folio</h1>
+        <h1 className="font-display text-4xl text-ink-800 mb-2">Zwand</h1>
         <p className="text-ink-400 text-sm font-light">your personal space</p>
       </div>
       <SignIn

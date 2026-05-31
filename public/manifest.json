@@ -1,6 +1,6 @@
 {
-  "name": "Folio",
-  "short_name": "Folio",
+  "name": "Zwand",
+  "short_name": "Zwand",
   "description": "Your personal space to write and share.",
   "start_url": "/",
   "display": "standalone",
